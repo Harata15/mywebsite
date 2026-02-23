@@ -1,0 +1,87 @@
+ body    {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif, 'Roboto', sans-serif;
+    background-color: #8caad3;
+    background-image: url(https://img.freepik.com/premium-photo/spring-card-with-blooming-with-soft-light-effect_476363-3016.jpg);
+    background-size: cover;
+    background-position: center;
+  } 
+
+  header {
+    background-color: transparent;
+    color: #36454F;
+    padding: 5px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 28px;
+  }
+  .navbar {
+    background-color: transparent;
+    color: #36454F;
+    margin: 36px;
+    padding: 10px;
+    font-size: 30px;
+  }
+  nav ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    margin-right: 30px;
+    padding: 0;
+    gap: 50px;
+    list-style: none;
+    font-weight: bold;
+
+  }
+
+  nav ul li {
+    display: inline;
+  }
+  nav ul li a {
+    color: #36454F;
+    text-decoration: none;
+  
+  }
+  a:hover {
+    color: #f864c7;
+  } 
+
+  footer {
+    position: relative;
+    background-color: rgb(104, 100, 214, 0.4);
+    color: #36454F;
+    padding: 10px;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: bold;
+    height: 88px;
+    margin-top: 100px;
+  }
+
+
+  .home {
+    padding: 20px;
+    text-align: center;
+    color: #36454F;
+    font-size: 36px;
+    background-color: none;
+    margin-top: 25px;
+  }
+  .about {
+    padding: 20px;
+    text-align: left;
+    color: #36454F;
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  .contact {
+    padding: 20px;
+    text-align: left;
+    color: #36454F;
+    font-size: 24px;
+  }
