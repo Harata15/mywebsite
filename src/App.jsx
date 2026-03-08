@@ -5,22 +5,25 @@ import Footer from './components/Footer.jsx'
 import Home from './Pages/Home.jsx'
 import About from './Pages/About.jsx'
 import Contact from './Pages/Contact.jsx'
+import Login from './Pages/Login.jsx'
 
 function App() {
   return (
     <>
-      <Header />
+  
       <Router>
         <Navbar /> 
         
         <Routes>
           <Route path="/" element={
             <>
+              <Header />
               <Home />
               <Footer />
             </> } />
           <Route path="/about" element={<About /> } />
           <Route path="/contact" element={<Contact /> } />
+          <Route path="/login" element={<Login /> } />
         </Routes> 
       </Router>
     </>
